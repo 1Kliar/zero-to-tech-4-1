@@ -1,0 +1,16 @@
+[
+  {
+    "text": "感觉很舒服",
+    "score": 0.82,
+    "label": "偏积极",
+    "pinyin": "gǎn jué hěn shū fú",
+    "created_at": "2026-12-06T07:35:51+00:00"
+  },
+  {
+    "text": "感觉很难受",
+    "score": 0.48,
+    "label": "中性",
+    "pinyin": "gǎn jué hěn nán shòu",
+    "created_at": "2026-12-06T07:36:00+00:00"
+  }
+]
