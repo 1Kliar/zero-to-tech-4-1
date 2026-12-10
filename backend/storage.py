@@ -28,8 +28,6 @@ def init_db():
     conn.commit()
     conn.close()
 
-
-
 def save_record(session_id, record):
     conn = get_conn()
     cur = conn.cursor()
