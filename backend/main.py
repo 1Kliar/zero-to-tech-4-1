@@ -32,8 +32,8 @@ def get_session_id(request: Request, response: Response) -> str:
         sid = uuid.uuid4().hex                    # 一串随机、不重复的 id
         response.set_cookie(
             "session_id", sid,
-            httponly=True, samesite="None",
-            secure=True,
+            httponly=True, samesite="lax",
+            secure=False,
             max_age=60 * 60 * 24 * 30,            # 记 30 天
         )
     return sid
